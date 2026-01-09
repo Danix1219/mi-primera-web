@@ -12,7 +12,7 @@ func main() {
 
 	// Ruta principal
 	e.GET("/", func(c echo.Context) error {
-		return c.File("templates/index.html")
+		return c.File("Templates/index.html")
 	})
 
 	e.Logger.Fatal(e.Start(":8080"))
